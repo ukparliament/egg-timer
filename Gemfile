@@ -48,9 +48,6 @@ gem 'annotaterb'
 # To make CORS configuration easier and handle it in Rack middleware
 gem "rack-cors"
 
-# For exception handling
-gem 'rollbar'
-
 group :development, :test do
   # Call 'byebug' anywhere in the code to stop execution and get a debugger console
   gem 'byebug'
